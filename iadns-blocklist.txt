@@ -1,10 +1,18 @@
 ! Title: IaDNS Blocklist
-! Description: 209,897 domains blocking ads, trackers, phishing and malware. Merged from public feeds: Phishing Army (community), StevenBlack hosts (MIT), AdAway (CC-BY 3.0), plus curated test-threat domains. Safety-filtered and verified against live DNS. Compatible: AdGuard Home, Pi-hole, Technitium, NextDNS, uBlock Origin.
+! Description: 209,892 blocked domains + trusted whitelist. Blocks ads, trackers, phishing, malware. Merged: Phishing Army (community), StevenBlack hosts (MIT), AdAway (CC-BY 3.0). Whitelisted: a-ads.com network (privacy-first ads - no tracking, no PII, operator-approved). Compatible: AdGuard Home, Pi-hole, Technitium, NextDNS, uBlock Origin.
 ! Homepage: https://iadns.iakovf1.com
 ! Licence: MIT (c) Iakov Fomin. Sources: phishing.army (community licence), github.com/StevenBlack/hosts (MIT, (c) Steven Black), adaway.org (CC-BY 3.0)
-! Version: 2.2
+! Version: 2.3
 ! Last modified: 2026-11-29
 !
+! ==== WHITELIST (trusted by IaDNS operator) ====
+@@||a-ads.com^
+@@||acceptable.a-ads.com^
+@@||ad.a-ads.com^
+@@||static.a-ads.com^
+@@||click.a-ads.com^
+!
+! ==== BLOCK RULES ====
 ||00000.uno^
 ||0.0.0.0.creative.hpyrdr.com^
 ||0.0.0.0.hpyrdr.com^
@@ -4652,7 +4660,6 @@
 ||a.ads1.msn.com^
 ||a.ads2.msads.net^
 ||a.ads2.msn.com^
-||a-ads.com^
 ||a.adskeeper.co.uk^
 ||a.ads.rmbl.ws^
 ||a.adsrvr.org^
@@ -5144,7 +5151,6 @@
 ||accenosses.store^
 ||accensotto.cyou^
 ||accentcoachmary.com^
-||acceptable.a-ads.com^
 ||acceptancegood.monster^
 ||accept-booking78.com^
 ||accepted-lime-a9knrzmk-dpudkkkxu6y8.edgeone.dev^
@@ -6025,7 +6031,6 @@
 ||ad9digital.checkm8.com^
 ||ad9.speedbit.com^
 ||ad.a8.net^
-||ad.a-ads.com^
 ||ad.abcnews.com^
 ||ad.abctv.com^
 ||ad.abema.io^
@@ -48206,7 +48211,6 @@
 ||click2.yllix.com^
 ||click4.liftoff.io^
 ||click4.pro^
-||click.a-ads.com^
 ||clickadddilla.com^
 ||clickad.eo.pl^
 ||click.adimmix.com^
@@ -149457,7 +149461,6 @@
 ||static2.chartbeat.com^
 ||static.2mdn.net^
 ||static.4chan-ads.org^
-||static.a-ads.com^
 ||static.accesstrade.vn^
 ||static.ad.atdmt.com^
 ||static.adbutter.net^

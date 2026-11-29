@@ -4645,7 +4645,6 @@ a.ads1.msads.net
 a.ads1.msn.com
 a.ads2.msads.net
 a.ads2.msn.com
-a-ads.com
 a.adskeeper.co.uk
 a.ads.rmbl.ws
 a.adsrvr.org
@@ -5137,7 +5136,6 @@ accennondi.cyou
 accenosses.store
 accensotto.cyou
 accentcoachmary.com
-acceptable.a-ads.com
 acceptancegood.monster
 accept-booking78.com
 accepted-lime-a9knrzmk-dpudkkkxu6y8.edgeone.dev
@@ -6018,7 +6016,6 @@ ad9.checkm8.com
 ad9digital.checkm8.com
 ad9.speedbit.com
 ad.a8.net
-ad.a-ads.com
 ad.abcnews.com
 ad.abctv.com
 ad.abema.io
@@ -48199,7 +48196,6 @@ click2freemoney.com
 click2.yllix.com
 click4.liftoff.io
 click4.pro
-click.a-ads.com
 clickadddilla.com
 clickad.eo.pl
 click.adimmix.com
@@ -149450,7 +149446,6 @@ static2.adtimaserver.vn
 static2.chartbeat.com
 static.2mdn.net
 static.4chan-ads.org
-static.a-ads.com
 static.accesstrade.vn
 static.ad.atdmt.com
 static.adbutter.net
