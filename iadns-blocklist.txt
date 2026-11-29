@@ -1,0 +1,75 @@
+! Title: IaDNS Blocklist
+! Description: Blocks ads, trackers, popups and malware domains. Works with AdGuard Home, AdGuard, Pi-hole, Technitium, NextDNS, uBlock Origin.
+! Homepage: https://iadns.iakovf1.com
+! Licence: MIT
+! Version: 1.0
+! Last modified: 2026-11-29
+!
+! ===== AD NETWORKS =====
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||2mdn.net^
+||adnxs.com^
+||rubiconproject.com^
+||pubmatic.com^
+||criteo.com^
+||adsrvr.org^
+||openx.net^
+||smartadserver.com^
+||casalemedia.com^
+||yieldmo.com^
+||sharethrough.com^
+||zedo.com^
+||adform.net^
+||3lift.com^
+||teads.tv^
+||bidswitch.net^
+||lijit.com^
+||adroll.com^
+||revcontent.com^
+||media.net^
+||contextweb.com^
+||yieldlab.net^
+||amazon-adsystem.com^
+||a-mo.net^
+||adsafeprotected.com^
+||doubleverify.com^
+!
+! ===== ANALYTICS & TRACKERS =====
+||google-analytics.com^
+||analytics.google.com^
+||googletagmanager.com^
+||scorecardresearch.com^
+||quantserve.com^
+||ads-twitter.com^
+||analytics.twitter.com^
+||graph.facebook.com^
+||hotjar.com^
+||mixpanel.com^
+||segment.io^
+||segment.com^
+||amplitude.com^
+||heap.io^
+||fullstory.com^
+||clarity.ms^
+||statcounter.com^
+||histats.com^
+!
+! ===== NATIVE ADS =====
+||outbrain.com^
+||taboola.com^
+||mgid.com^
+||zergnet.com^
+||content-ad.net^
+!
+! ===== POPUP & AGGRESSIVE ADS =====
+||popads.net^
+||popcash.net^
+||propellerads.com^
+||adcash.com^
+!
+! ===== MALWARE / CRYPTOJACKING =====
+||coinhive.com^
+||authedmine.com^
+||crypto-looter.com^
