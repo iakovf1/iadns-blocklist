@@ -51668,6 +51668,7 @@ crasheye.cn
 crashlytics.163.com
 crashlytics.com
 crashlyticsreports-pa.googleapis.com
+crash-repo.aggregateintelligence.com
 crasssbarr.cyou
 cratecamera.com
 cratek.maximolshevsky.com
@@ -55067,6 +55068,7 @@ demo.royalappspos.com
 demosrilas.cyou
 demostapro-app.com
 demo-tailwind-sooty.vercel.app
+demo.testfire.net
 demotrans.com.bd
 demotwish.cyou
 demo.vertexinfo.in
@@ -86322,6 +86324,7 @@ internationalwomeninfilm.com
 internationalworkopportunities.com
 internet360.top
 internetautoguide.us.intellitxt.com
+internetbadguys.com
 internet.billboard.cz
 internetcim.com
 internet-cleaning-tool.capital-software.qarchive.org
@@ -100230,6 +100233,7 @@ maluve.shop
 malvealbor.store
 malvedisfo.cyou
 malwa-groszava.online
+malware.wicar.org
 malwinakonopacka.live
 malxxadministered.info
 maly223.weebly.com
@@ -156783,6 +156787,7 @@ testrez19282.best
 testrez19283.best
 testrez19284.best
 testrez19285.best
+testsafebrowsing.appspot.com
 testscrap4.com
 test-script.dotmetrics.net
 test-skynet-cor-pco.smartlinks.dev
@@ -190726,6 +190731,7 @@ www.malleecapitholm-aibot.com
 www.mallesecer.store
 www.malmandelsskab.com
 www.malvealbor.store
+www.malware.wicar.org
 www.mambon.pl
 www.mammaagevo.store
 www.mammut-outlet.pl

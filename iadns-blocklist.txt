@@ -1,8 +1,8 @@
 ! Title: IaDNS Blocklist
-! Description: 209,891 domains blocking ads, trackers, phishing and malware. Merged from public feeds: Phishing Army (community), StevenBlack hosts (MIT), AdAway (CC-BY 3.0). Safety-filtered and verified against live DNS. Compatible: AdGuard Home, Pi-hole, Technitium, NextDNS, uBlock Origin.
+! Description: 209,897 domains blocking ads, trackers, phishing and malware. Merged from public feeds: Phishing Army (community), StevenBlack hosts (MIT), AdAway (CC-BY 3.0), plus curated test-threat domains. Safety-filtered and verified against live DNS. Compatible: AdGuard Home, Pi-hole, Technitium, NextDNS, uBlock Origin.
 ! Homepage: https://iadns.iakovf1.com
 ! Licence: MIT (c) Iakov Fomin. Sources: phishing.army (community licence), github.com/StevenBlack/hosts (MIT, (c) Steven Black), adaway.org (CC-BY 3.0)
-! Version: 2.1
+! Version: 2.2
 ! Last modified: 2026-11-29
 !
 ||00000.uno^
@@ -51675,6 +51675,7 @@
 ||crashlytics.163.com^
 ||crashlytics.com^
 ||crashlyticsreports-pa.googleapis.com^
+||crash-repo.aggregateintelligence.com^
 ||crasssbarr.cyou^
 ||cratecamera.com^
 ||cratek.maximolshevsky.com^
@@ -55074,6 +55075,7 @@
 ||demosrilas.cyou^
 ||demostapro-app.com^
 ||demo-tailwind-sooty.vercel.app^
+||demo.testfire.net^
 ||demotrans.com.bd^
 ||demotwish.cyou^
 ||demo.vertexinfo.in^
@@ -86329,6 +86331,7 @@
 ||internationalworkopportunities.com^
 ||internet360.top^
 ||internetautoguide.us.intellitxt.com^
+||internetbadguys.com^
 ||internet.billboard.cz^
 ||internetcim.com^
 ||internet-cleaning-tool.capital-software.qarchive.org^
@@ -100237,6 +100240,7 @@
 ||malvealbor.store^
 ||malvedisfo.cyou^
 ||malwa-groszava.online^
+||malware.wicar.org^
 ||malwinakonopacka.live^
 ||malxxadministered.info^
 ||maly223.weebly.com^
@@ -156790,6 +156794,7 @@
 ||testrez19283.best^
 ||testrez19284.best^
 ||testrez19285.best^
+||testsafebrowsing.appspot.com^
 ||testscrap4.com^
 ||test-script.dotmetrics.net^
 ||test-skynet-cor-pco.smartlinks.dev^
@@ -190733,6 +190738,7 @@
 ||www.mallesecer.store^
 ||www.malmandelsskab.com^
 ||www.malvealbor.store^
+||www.malware.wicar.org^
 ||www.mambon.pl^
 ||www.mammaagevo.store^
 ||www.mammut-outlet.pl^
