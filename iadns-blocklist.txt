@@ -1,9 +1,9 @@
 ! Title: IaDNS Blocklist
-! Description: 200k+ curated domains blocking ads, trackers, phishing and malware. Merged from public feeds: Phishing Army (community sources), StevenBlack hosts (MIT). Verified against live DNS. Works with AdGuard Home, Pi-hole, Technitium, NextDNS, uBlock Origin.
+! Description: 209,891 domains blocking ads, trackers, phishing and malware. Merged from public feeds: Phishing Army (community), StevenBlack hosts (MIT), AdAway (CC-BY 3.0). Safety-filtered and verified against live DNS. Compatible: AdGuard Home, Pi-hole, Technitium, NextDNS, uBlock Origin.
 ! Homepage: https://iadns.iakovf1.com
-! Licence: MIT (c) Iakov Fomin. Sources: phishing.army (community licence), github.com/StevenBlack/hosts (MIT, (c) Steven Black)
-! Version: 2.0
-! Last modified: 2026-11-28
+! Licence: MIT (c) Iakov Fomin. Sources: phishing.army (community licence), github.com/StevenBlack/hosts (MIT, (c) Steven Black), adaway.org (CC-BY 3.0)
+! Version: 2.1
+! Last modified: 2026-11-29
 !
 ||00000.uno^
 ||0.0.0.0.creative.hpyrdr.com^
@@ -28974,6 +28974,7 @@
 ||ampliopujantazgo.com^
 ||amplioreditavia.com^
 ||ampliposse-br.net^
+||amplitude.com^
 ||amplobenvaloria.com^
 ||amplocrescorio.net^
 ||amplolucrenio-app.com^
@@ -30520,6 +30521,7 @@
 ||api.d.xiaomi.com^
 ||api.eagllwin.com^
 ||api.easternbusiness.gr.com^
+||api.engager.ecbsn.com^
 ||api.ent.mobileanjian.com^
 ||api.eqmob.com^
 ||api.ero-advertising.com^
@@ -30755,6 +30757,7 @@
 ||api.treasuredata.com^
 ||api.triver.jp^
 ||api.tumra.com^
+||apituner.ecbsn.com^
 ||api.tusdk.com^
 ||api.tvpage.com^
 ||api.uca.cloud.unity3d.com^
@@ -32735,6 +32738,7 @@
 ||assets.deployads.com^
 ||assets.devdesenvolvimento.com.br^
 ||assets.emailsagency.com^
+||assets.emarsys.net^
 ||assets.gunosy.com^
 ||assets.harafunnel.com^
 ||assets.igapi.com^
@@ -32758,6 +32762,7 @@
 ||assets.quantcount.com^
 ||assets.rbl.ms^
 ||assets.revcontent.com^
+||assets-secure.applicaster.com^
 ||assets.soom.la^
 ||assets.taboola.com^
 ||assets.tapad.com^
@@ -33871,6 +33876,7 @@
 ||authsndxx.wixstudio.com^
 ||auth-spectrum-net-login09.framer.ai^
 ||auth-spectrum-net-login1.framer.ai^
+||auth.split.io^
 ||authstart-ledzarcdn.wixstudio.com^
 ||authstart-trezr.wixstudio.com^
 ||authstep1483-booking.com^
@@ -45726,6 +45732,7 @@
 ||cdn.spectate.com^
 ||cdn.speedcurve.com^
 ||cdn.speedshiftmedia.com^
+||cdn.split.io^
 ||cdn.spotxcdn.com^
 ||cdn.spotxcdn.com.edgekey.net^
 ||cdn.spoutable.com^
@@ -52895,6 +52902,7 @@
 ||custom-button-pichinha.lovable.app^
 ||custom-desktop.wixstudio.com^
 ||customercaretslbellnetstatement.weebly.com^
+||customer.cludo.com^
 ||customerevents.netflix.com^
 ||customer.iad-03.braze.com^
 ||customer-iam-297e8.firebaseapp.com^
@@ -63954,6 +63962,7 @@
 ||events.claspws.tv^
 ||events-collector-api.viacom.tech^
 ||events-collector.spot.im^
+||events.engager.ecbsn.com^
 ||events.engageya.com^
 ||events-eu.freshsuccess.com^
 ||events.foreseeresults.com^
@@ -63972,6 +63981,7 @@
 ||events.redditmedia.com^
 ||events.samsungads.com^
 ||events.simpli.fi^
+||events.split.io^
 ||events.startappservice.com^
 ||events.steelhousemedia.com^
 ||events.streamrail.net^
@@ -65863,6 +65873,7 @@
 ||fcv12vtiolbs.cfd^
 ||fc.webmasterpro.de^
 ||fc.wipocozostore.top^
+||fc.yahoo.com^
 ||fd1c90.lovessparkle.com^
 ||fd1.eye.to^
 ||fd2.eye.to^
@@ -66399,6 +66410,7 @@
 ||ffbwuk.bernadettemcinerney.com^
 ||ffc-4-473483-ox.firebaseapp.com^
 ||ffch.rp8trq.qpon^
+||ffconf.ecbsn.com^
 ||ff.connextra.com^
 ||ffcu-31959.firebaseapp.com^
 ||ffcu-31959.web.app^
@@ -101592,6 +101604,7 @@
 ||mechavoidai.com^
 ||mechtech.za.com^
 ||mechvibes.org^
+||me-client.eservice.emarsys.net^
 ||mecmgt.com^
 ||mecmotlineer.com^
 ||meconiumbarratrous.sbs^
@@ -104007,6 +104020,7 @@
 ||mobilepay-mitld.web.app^
 ||mobileposse.com^
 ||mobile-production.content-square.net^
+||mobile-sdk-config.gservice.emarsys.net^
 ||mobile-sdk-resources.jumio.com^
 ||mobilesdk-us.kampyle.com^
 ||mobile-service.segment.com^
@@ -128217,6 +128231,7 @@
 ||product.adtima.vn^
 ||product-cdn.liftoff-creatives.io^
 ||production-adkviewtrackingtagserver.ap-northeast-1.elasticbeanstalk.com^
+||production-cmp.isgprivacy.cbsi.com^
 ||production-minds.com^
 ||production-tracking.riviu.co^
 ||production-videostore.com^
@@ -133579,6 +133594,7 @@
 ||ravkoryn.net^
 ||ravkoryn-pl.com^
 ||ravmendulix.shop^
+||ravm.tv^
 ||ravneli.shop^
 ||ravnkapito.net^
 ||ravnkapito.shop^
@@ -136921,6 +136937,7 @@
 ||rmnt.info^
 ||rmnvlnhx.shop^
 ||rmp.rakuten.com^
+||r.mradx.net^
 ||rm.recs.richrelevance.com^
 ||rmsboya.net^
 ||rmsboya.shop^
@@ -140848,10 +140865,12 @@
 ||sdk.postscript.io^
 ||sdk.pushdi.com^
 ||sdk.push.mob.com^
+||sdk.qikify.com^
 ||sdk.resu.io^
 ||sdk.scopely.io^
 ||sdk-services.appsflyer.com^
 ||sdk.sharethrough.com^
+||sdk.split.io^
 ||sdk.starbolt.io^
 ||sdk.stat.foreign.nearme.com.cn^
 ||sdk.streamrail.com^
@@ -144344,6 +144363,7 @@
 ||sitedoroxinho.pages.dev^
 ||site-enldger.wixstudio.com^
 ||site.falconbucks.com^
+||sitegenesis.production.deckers.coremedia.cloud^
 ||sitegiant.info^
 ||sitegold.digital^
 ||siteimproveanalytics.com^
@@ -145203,6 +145223,7 @@
 ||smackepist.rest^
 ||smac-ssp.com^
 ||smacznakolejowa.pl^
+||smadex.com^
 ||smaghdatti.store^
 ||smagrparlu.cyou^
 ||smagrtrauc.cyou^
@@ -199453,6 +199474,7 @@
 ||www.taoisonire.store^
 ||www.tapair.com^
 ||www.tappevessi.store^
+||www.tapresearch.com^
 ||www.tarafsiz-bolge.net^
 ||www.taragon-opulon-ai-platform.com^
 ||www.tarandka.com^
