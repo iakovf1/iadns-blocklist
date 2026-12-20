@@ -11,7 +11,6 @@ Run:  python3 scripts/build_blocklist.py
 """
 
 import re
-import sys
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -62,8 +61,6 @@ def fetch(url: str) -> str:
 def clean(dom: str):
     """Normalise a candidate domain; return None if it is not a valid domain."""
     d = dom.strip().lower().rstrip(".")
-    if d.startswith("www."):
-        d = d[4:] if d.count(".") >= 2 else d
     if not DOMAIN_RE.match(d):
         return None
     if "." not in d or d.replace(".", "").isdigit():
